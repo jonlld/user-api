@@ -129,7 +129,7 @@ paths:
                 example: User not found
         500:
           $ref: "#/responses/InternalServerError"
-  /users/:
+  /users:
     get:
       tags:
         - Users
